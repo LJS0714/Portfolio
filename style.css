@@ -22,5 +22,6 @@ figcaption{font-size:13px;color:#6b746e;margin-top:6px}
 .chain{background:#eef4f0;padding:12px 16px;max-width:none}
 .video{aspect-ratio:16/9;margin:24px 0 8px}.video iframe{width:100%;height:100%;border:0}
 .player{display:block;width:100%;aspect-ratio:16/9;background:#000;margin-top:20px}.cap{font-size:13px;color:#6b746e;margin-top:6px}
+.player,.video{max-width:640px}
 footer{padding:80px 20px 40px;text-align:center;color:#6b746e;font-size:13px}
 @media(max-width:700px){.cards,.g2,.g3,.three{grid-template-columns:1fr}header{padding:56px 0 32px}section{padding-top:64px}dl div{grid-template-columns:80px 1fr}}
